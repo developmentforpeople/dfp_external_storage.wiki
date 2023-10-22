@@ -20,7 +20,6 @@ Simplest cloud file management for Frappe / ERPNext. S3 compatible external buck
 ### Per file examples
 
 
-IMPORTANTE!!! IMPLEMENTAR PARA ARCHIVOS GRANDES (VÍDEOS) QUE SE CARGUE DIRECTAMENTE DE S3, FIRMANDO URL
 
 ## Requirements
 
