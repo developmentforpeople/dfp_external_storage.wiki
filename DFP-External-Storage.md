@@ -10,16 +10,19 @@ Simplest cloud file management for Frappe / ERPNext. S3 compatible external buck
 
 ### Move files / objects from S3 compatible bucket to another S3 compatible bucket (between buckets in same or different connection)
 
-
+[move_objects_from_one_s3_compatible_bucket_to_another.webm](https://github.com/developmentforpeople/dfp_external_storage/assets/47140294/9c4d7197-d19e-422e-85a9-8af7725014f0)
 
 ### Move files / objects from S3 compatible bucket to local file system
 
+[move_objects_from_s3_compatible_to_local_filesystem.webm](https://github.com/developmentforpeople/dfp_external_storage/assets/47140294/2d4eccf1-f7e2-4c89-9694-95ec36b6856d)
 
 ### Move files in local filesystem to S3 compatible bucket
 
+[move_local_files_to_s3_compatible_bucket.webm](https://github.com/developmentforpeople/dfp_external_storage/assets/47140294/6a19d3b6-48c6-46a1-a08d-29d3555b4419)
+
 ### Per file examples
 
-
+[move_file_from_s3_compatible_bucket_to_different_one_then_to_local_file.webm](https://github.com/developmentforpeople/dfp_external_storage/assets/47140294/1a4f216a-a6b4-4728-a27e-efdf4cbcf983)
 
 ## Requirements
 
