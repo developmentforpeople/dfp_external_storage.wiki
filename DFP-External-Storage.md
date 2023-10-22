@@ -1,11 +1,6 @@
-# DFP External Storage
-
 Simplest cloud file management for Frappe / ERPNext. S3 compatible external bucket can be assigned per Frappe folder, allowing you to fine-tune the location of your Frappe / ERPNext "File"s: within local filesystem or to exteral S3 bucket.
 
 [![Frappe files within S3 buckets](/dfp_external_storage/public/image/demo.png)](https://www.youtube.com/embed/2uTnWZxhtug)
-
-
-IMPORTANTE!! PONER MÁS GIFS!! CON FUNCIONALIDADES!!
 
 ## Examples / Use cases
 
@@ -13,9 +8,12 @@ IMPORTANTE!! PONER MÁS GIFS!! CON FUNCIONALIDADES!!
 
 [upload_frappe_erpnext_files_s3_compatible_bucket.webm](https://github.com/developmentforpeople/dfp_external_storage/assets/47140294/68592d26-4391-45fc-bd75-d4d5f06ce899)
 
-### Move files / objets from S3 compatible bucket to another S3 compatible bucket (between buckets in same or different connection)
+### Move files / objects from S3 compatible bucket to another S3 compatible bucket (between buckets in same or different connection)
+
+
 
 ### Move files / objects from S3 compatible bucket to local file system
+
 
 ### Move files in local filesystem to S3 compatible bucket
 
